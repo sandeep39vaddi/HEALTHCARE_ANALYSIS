@@ -45,15 +45,15 @@ This project analyzes healthcare insurance data to identify trends in medical co
 
 ### Smoker vs Medical Charges
 
-![Smoker Cost](images/smoker_cost.png)
+![Smoker Cost](smoker_cost.png)
 
 ### Region vs Charges
 
-![Region Cost](images/region_cost.png)
+![Region Cost](region_cost.png)
 
 ### BMI vs Charges
 
-![BMI Cost](images/bmi_cost.png)
+![BMI Cost](bmi_cost.png)
 
 ---
 
